@@ -12,8 +12,9 @@ rewards and restrictions based on your level in the skill.
 - Mastery allows breaking blocks at diamond harvest speed without a tool (diamond tools would break even faster).
 
 ## Extra Resource Rewards
-- Harvesting with a shovel gives a percent chance for drops from a rare loot table 
-   (wood 1%) (stone 5%) (iron 7.5%) (gold 30%) (diamond 15%)
+- Harvesting with a shovel gives a percent chance for drops from a rare loot table
+   (wood 0.5%) (stone 2.5%) (iron 5%) (gold 30%) (diamond 15%)
+- Drop chances will be further modified by a total of 10% at level 99 (scaling by mastery completion percentage).
 - Experience Lamps from breaking blocks
 - Extra chances of getting flint out of gravel (100% chance at 99, togglable option to disable this and get gravel again)
 - Loot Tables to be determined elsewhere, but with a focus on configurability by users or other modders that interface with the mod.
