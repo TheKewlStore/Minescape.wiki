@@ -1,7 +1,7 @@
 __NOTOC__
 
-= [[Home]] =
-= [[Skills]] =
-== [[Digging]] ==
-== [[Attack]] ==
-= [[Knowledge Base]] =
+* [[Home]]
+* [[Skills]]
+** [[Digging]]
+** [[Attack]]
+* [[Knowledge Base]]
