@@ -1,6 +1,6 @@
 __NOTOC__
 * [[Home]]
-* [[Skills]]
+* Skills
 ** [[Digging]]
 ** [[Attack]]
 * [[Knowledge Base]]
