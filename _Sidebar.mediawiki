@@ -4,4 +4,4 @@ __NOTOC__
 = [[Skills]] =
 == [[Digging]] ==
 == [[Attack]] ==
-= [[Knowledge Base]]
+= [[Knowledge Base]] =
