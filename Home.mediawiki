@@ -4,7 +4,6 @@ This wiki covers everything related to the minescape mod project, written by The
 
 = Overview =
 The main premise of the Minescape mod is to introduce a set of skills into minecraft similar to Runescape (or MCMMO from Bukkit). The ultimate motivation of this mod is to enhance the experience of modded minecraft with an increased sense of progression and goals throughout a playthrough.
-{{tocright}}
 
 = Skills =
 
@@ -12,7 +11,7 @@ The main premise of the Minescape mod is to introduce a set of skills into minec
 * [[Digging]]
 * [[Attack]]
 
-== Proposed Skills ==
+== Resource Skills ==
 * Mining
 * Farming
 * Fishing
@@ -25,29 +24,21 @@ The main premise of the Minescape mod is to introduce a set of skills into minec
 * Runecrafting
 * Prayer
 
-# Combat Stats
-Constitution stat
-* Melee
-  * sword
-  * axe
+== Combat Skills ==
+* Constitution
+* Attack
 * Ranged
-  * bow
-  * thrown
 * Magic
-  * wand
-  * staff
 * Defense
-  * armor
-  * shield
 
-# Extensible Skills System
+== Custom Skills ==
 Part of the Minescape mod system is an extensible skills system which allows other mod makers to hook into a Skills interface to create their own custom skills and define the interactions that skill has with players. This system comes with a mechanism to display these skills to users as part of the inventory gui and individual skills have the ability to define rewards and benefits from leveling up these skills.
 
-## Using the system to create a new skill
+=== Creating a new skill ===
 The first thing to do when creating a new skill to register to the system, other than planning out the mechanics of the skill, is to decide how you will define the skill within the system. You have two options to do this:
 1) Create a class extending from the BasicSkill class -- This approach is the simplest approach and gives you the most functionality for free, but takes away some freedom. The BasicSkill class comes with a fixed experience requirement per level approach, containing an array xpLevels which denotes the total xp required for each level. Having this implementation provided takes away a lot of the work of implementing a custom skill, but as mentioned you lose the ability to specify xp requirements by i.e a function approximation.
 
-# Knowledge Base
+= Knowledge Base =
 This project is both a full-blown mod and a learning process for myself, as this is my first minecraft mod.
 
 Throughout this process I have and will likely continue to run into several snags due to the complexity of this mod 
