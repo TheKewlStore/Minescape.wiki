@@ -1,16 +1,17 @@
-# Intro
+= Intro =
 Welcome to the Minescape wiki!
 This wiki covers everything related to the minescape mod project, written by TheKewlStore.
 
-# Overview
+= Overview =
 The main premise of the Minescape mod is to introduce a set of skills into minecraft similar to Runescape (or MCMMO from Bukkit). The ultimate motivation of this mod is to enhance the experience of modded minecraft with an increased sense of progression and goals throughout a playthrough.
 
-# Current Skills
-- [Digging](https://github.com/TheKewlStore/Minescape/wiki/Digging-Skill)
-- [Attack](https://github.com/TheKewlStore/Minescape/wiki/Attack-Skill)
+__TOC__
 
-# Proposed Skills
-* [Digging](docs/skills/Digging.MD)
+= Current Skills =
+* [[Digging]]
+* [[Attack]]
+
+== Proposed Skills ==
 * Mining
 * Farming
 * Fishing
