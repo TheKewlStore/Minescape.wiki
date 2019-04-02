@@ -46,4 +46,12 @@ The first thing to do when creating a new skill to register to the system, other
 1) Create a class extending from the BasicSkill class -- This approach is the simplest approach and gives you the most functionality for free, but takes away some freedom. The BasicSkill class comes with a fixed experience requirement per level approach, containing an array xpLevels which denotes the total xp required for each level. Having this implementation provided takes away a lot of the work of implementing a custom skill, but as mentioned you lose the ability to specify xp requirements by i.e a function approximation.
 
 # Knowledge Base
-As this mod development has been a learning process for me, I have been compiling a knowledge base covering any different snags I've run into during development and how I solved them. A lot of the forge library is lacking in documentation and it's generally hard to find answers to specific questions so I'm hoping this knowledge base will help someone else in the future.
+This project is both a full-blown mod and a learning process for myself, as this is my first minecraft mod.
+
+Throughout this process I have and will likely continue to run into several snags due to the complexity of this mod 
+and the lacking amount of documentation on the Forge project.
+
+Therefore, I have decided to compile a FAQ/List of different problems I've solved along the way including an explanation
+ of the issue and an explanation of the solution in a way that could be extended to any other problems similar.
+ 
+This list will be maintained in the [Knowledge Base Page](https://github.com/TheKewlStore/Minescape/wiki/Modding-Knowledge-Base)
