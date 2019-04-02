@@ -1,3 +1,5 @@
+{{tocright}}
+
 = Intro =
 Welcome to the Minescape wiki!
 This wiki covers everything related to the minescape mod project, written by TheKewlStore.
