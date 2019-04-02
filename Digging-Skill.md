@@ -6,6 +6,7 @@ rewards and restrictions based on your level in the skill.
 ## Overview
 - [Level-based scaling block breaking speed](#scaling-break-speed)
 - [Extra Resource Rewards](#extra-resource-rewards) 
+- [Skillcape with Digging Related Perks][#skillcape]
 - [Utility](#utility)
 
 ## Scaling Break Speed
@@ -19,8 +20,11 @@ rewards and restrictions based on your level in the skill.
 - Extra chances of getting flint out of gravel (100% chance at 99, togglable option to disable this and get gravel again)
 - Loot Tables to be determined elsewhere, but with a focus on configurability by users or other modders that interface with the mod.
 
+## Skillcape
+The digging skill cape, implemented using the baubles api, will be a body slot bauble, awarded at mastery digging (level 99), and when worn will allow players to break blocks related to digging (dirt, sand, gravel) at extremely fast speeds.
+
 ## Utility
-- Level 90(?) allows breaking a stack of falling blocks all at once (i.e gravel or sand).
+- Level 90(?) allows breaking a stack of falling blocks all at once (i.e gravel or sand). (TODO)
 
 # Restrictions
 ## Overview
