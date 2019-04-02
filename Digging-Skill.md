@@ -6,7 +6,7 @@ rewards and restrictions based on your level in the skill.
 ## Overview
 - [Level-based scaling block breaking speed](#scaling-break-speed)
 - [Extra Resource Rewards](#extra-resource-rewards) 
-- [Skillcape with Digging Related Perks][#skillcape]
+- [Skillcape with Digging Related Perks](#skillcape)
 - [Utility](#utility)
 
 ## Scaling Break Speed
