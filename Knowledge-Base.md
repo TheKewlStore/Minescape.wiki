@@ -1,4 +1,4 @@
-# FAQ/Knowledge Base
+# Intro
 This file (as mentioned in the readme) is intended to be a list of snags and gotcha's I've run into
 during the development cycle of the Minescape project. This list is designed for other developers
 and as such will be written under the assumption that you understand or can look up any references to the
